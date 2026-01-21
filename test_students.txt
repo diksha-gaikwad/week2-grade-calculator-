@@ -1,0 +1,13 @@
+Number of Students: 2
+
+Student 1:
+Name: snehal
+Physics: 85
+Chemistry: 90
+Mathematics: 88
+
+Student 2:
+Name: Diksha
+Physics: 78
+Chemistry: 82
+Mathematics: 80

@@ -1,0 +1,13 @@
+STUDENT REPORT
+
+Name               | Average | Grade | Remark
+------------------------------------------------
+snehal             | 87.67   | B     | Great Job 👍
+Diksha             | 80.00   | B     | Great Job 👍
+
+CLASS SUMMARY
+-------------------------
+Total Students : 2
+Class Average  : 83.83
+Highest Avg    : 87.67 (Rahul)
+Lowest Avg     : 80.00 (Diksha)

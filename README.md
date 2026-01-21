@@ -1,2 +1,28 @@
-# week2-grade-calculator-
-This project is a Python-based Student Grade Calculator developed as a Week 2 assignment. It takes marks for multiple students, calculates averages and grades, displays results in a formatted table, and generates class statistics. The project demonstrates the use of control flow, loops, lists, functions, and error handling
+# Student Grade Calculator – Week 2 Project
+
+## 📌 Project Description
+This is a Python console-based application that calculates
+student performance based on marks in three subjects.
+It demonstrates the use of control flow, loops, lists,
+functions, and error handling.
+
+## 🛠️ Technologies Used
+- Python 3
+- Control Flow (if-elif-else)
+- Loops (for, while)
+- Lists & Dictionaries
+- Functions
+- Exception Handling
+
+## 📂 Project Structure
+week2-grade-calculator/
+│── grade_calculator.py
+│── test_students.txt
+│── results_sample.txt
+│── README.md
+└── .ignore
+
+## ▶️ How to Run the Project
+1. Open terminal / command prompt
+2. Navigate to project folder
+3. Run the command:
