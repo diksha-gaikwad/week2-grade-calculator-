@@ -16,13 +16,14 @@ functions, and error handling.
 
 ## 📂 Project Structure
 week2-grade-calculator/
-│── grade_calculator.py
-│── test_students.txt
-│── results_sample.txt
-│── README.md
-└── .ignore
+--grade_calculator.py
+--test_students.txt
+--results_sample.txt
+--README.md
+
 
 ## ▶️ How to Run the Project
 1. Open terminal / command prompt
 2. Navigate to project folder
 3. Run the command:
+
